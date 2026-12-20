@@ -1,6 +1,6 @@
 import 'core-js/es/array/from-async';
 
-import { before as beforeAll, describe, it } from 'node:test';
+import { before, describe, it } from 'node:test';
 
 import { expect } from 'expect';
 import { sleep } from 'web-utility';
@@ -13,7 +13,7 @@ import { type Article, ArticleModel, mockArticles, UserModel } from './example/t
 describe('RestMigrator', () => {
   let sampleArticles: SourceArticle[];
 
-  beforeAll(async () => (sampleArticles = await Array.fromAsync(loadSourceArticles())));
+  before(async () => (sampleArticles = await Array.fromAsync(loadSourceArticles())));
 
   it('should handle Simple 1-to-1 mapping', async () => {
     const mapping: MigrationSchema<SourceArticle, Article> = {

@@ -3,7 +3,6 @@
     "strict": true,
     "target": "ES2020",
     "module": "CommonJS",
-    "rootDir": "./src",
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "forceConsistentCasingInFileNames": true,
@@ -13,6 +12,7 @@
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
+    "rootDir": "./src",
     "outDir": "./dist"
   },
   "include": ["src/**/*"],

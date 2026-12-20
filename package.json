@@ -1,6 +1,6 @@
 {
   "name": "mobx-restful-migrator",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "license": "LGPL-2.1-or-later",
   "author": "shiy2008@gmail.com",
   "description": "Data Migration framework based on MobX-RESTful",
@@ -17,10 +17,10 @@
     "type": "git",
     "url": "git+https://github.com/idea2app/MobX-RESTful-migrator.git"
   },
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/idea2app/MobX-RESTful-migrator/issues"
   },
+  "type": "commonjs",
   "source": "src/index.ts",
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
@@ -62,12 +62,11 @@
   },
   "lint-staged": {
     "*.{md,ts,json,yml}": "prettier --write",
-    "src/**/*.ts": "eslint --fix",
-    "test/**/*.ts": "eslint --fix"
+    "*.ts": "eslint --fix"
   },
   "scripts": {
     "prepare": "husky",
-    "test": "lint-staged && tsc --noEmit -p test/tsconfig.json && node --import @swc-node/register --test test/*.test.ts",
+    "test": "lint-staged  &&  tsc --noEmit -p test/tsconfig.json  &&  node --import @swc-node/register --test test/*.test.ts",
     "dev": "tsc --watch",
     "pack-dist": "rimraf dist/  &&  tsc",
     "pack-docs": "rimraf docs/  &&  typedoc src/",
