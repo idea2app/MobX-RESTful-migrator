@@ -48,6 +48,7 @@
     "lint-staged": "^17.7.1",
     "mobx": "^7.1.8",
     "prettier": "^3.10.3",
+    "rimraf": "^6.1.5",
     "typedoc": "^0.28.20",
     "typedoc-plugin-mdn-links": "^5.1.1",
     "typescript": "^6.0.3",
@@ -68,8 +69,8 @@
     "prepare": "husky",
     "test": "lint-staged && tsc --noEmit -p test/tsconfig.json && node --import @swc/register --test test/*.test.ts",
     "dev": "tsc --watch",
-    "pack-dist": "rm -rf dist/  &&  tsc",
-    "pack-docs": "rm -rf docs/  &&  typedoc src/",
+    "pack-dist": "rimraf dist/  &&  tsc",
+    "pack-docs": "rimraf docs/  &&  typedoc src/",
     "build": "npm run pack-dist  &&  npm run pack-docs",
     "prepublishOnly": "npm test  &&  npm run build"
   }
