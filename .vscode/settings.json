@@ -1,6 +1,4 @@
 {
-  "typescript.tsdk": "node_modules\\typescript\\lib",
-  "github-actions.workflows.pinned.workflows": [
-    ".github/workflows/main.yml"
-  ]
+  "js/ts.tsdk.path": "node_modules\\typescript\\lib",
+  "github-actions.workflows.pinned.workflows": [".github/workflows/main.yml"]
 }

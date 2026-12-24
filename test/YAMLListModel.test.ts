@@ -1,10 +1,13 @@
 import 'core-js/es/array/from-async';
 
+import { afterEach, beforeEach, describe, it } from 'node:test';
+
+import { expect } from 'expect';
 import { remove } from 'fs-extra';
 import { tmpdir } from 'os';
 import { join } from 'path';
 
-import { MigrationSchema, RestMigrator, YAMLListModel } from '../src';
+import { type MigrationSchema, RestMigrator, YAMLListModel } from '../src';
 
 interface CrawledData {
   fieldA: string;

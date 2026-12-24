@@ -376,4 +376,4 @@ const migrator = new RestMigrator(loadSourceArticles, ArticleModel, mapping, new
 [1]: https://github.com/idea2app/MobX-RESTful
 [2]: https://libraries.io/npm/mobx-restful-migrator
 [3]: https://github.com/idea2app/MobX-RESTful-migrator/actions/workflows/main.yml
-[4]: https://nodei.co/npm/mobx-restful-migrator/
+[4]: https://npm.im/mobx-restful-migrator/

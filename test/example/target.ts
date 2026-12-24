@@ -1,4 +1,4 @@
-import { IDType, NewData } from 'mobx-restful';
+import type { IDType, NewData } from 'mobx-restful';
 
 import { TableModel } from './model';
 
